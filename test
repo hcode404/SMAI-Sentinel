@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>SMAI Sentinel - Online Safety</title>
+    <style>
+        body { font-family: sans-serif; background-color: #111; color: white; text-align: center; padding: 50px; }
+        .logo { font-size: 48px; font-weight: bold; color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+        .tagline { font-size: 20px; color: #ccc; margin-top: 10px; }
+        .btn { display: inline-block; background: #00ff00; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="logo">SMAI SENTINEL</div>
+    <div class="tagline">יחידת הגנה וניטור לקהילת הרובלוקס בישראל</div>
+    <p>אנחנו פועלים לזיהוי וחשיפת הטרדות ברשת והפיכת הפלטפורמה לבטוחה יותר.</p>
+    <a href="https://www.roblox.com/users/9340070805/profile" class="btn">לפרופיל המפתח</a>
+</body>
+</html>
